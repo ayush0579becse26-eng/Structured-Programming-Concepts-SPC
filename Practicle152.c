@@ -63,3 +63,24 @@ Explanation:
 
 3, 6, 9 and 12 are divisible by 3 only, so they print Fizz. 5 and 10 are divisible by 5 only, so they print Buzz. 15 is divisible by both, so it prints FizzBuzz. The FizzBuzz check must come first, otherwise 15 would print Fizz.
 */
+#include <stdio.h>
+int main()
+{
+int n;
+    scanf("%d",&n);
+    for(int i = 1;i<=n;i++){
+        if(i%3==0&&i%5==0){
+            printf("\nFizzBuzz");
+        }
+        else if(i%3==0){
+            printf("\nFizz");
+        }
+        else if(i%5==0){
+            printf("\nBuzz");
+        }
+        else{
+            printf("\n%d",i);
+        }
+    }
+    return 0;
+}
