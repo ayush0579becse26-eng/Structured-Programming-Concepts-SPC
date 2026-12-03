@@ -84,6 +84,6 @@ int main()
          printf("\n%d -> F",marks);
      }
  }
-  printf("\nA+ Count= %d",count);
+  printf("\nA+ Count = %d",count);
     return 0;
 }

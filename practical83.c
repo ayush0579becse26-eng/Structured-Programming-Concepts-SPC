@@ -49,6 +49,10 @@ int atoiHelper(char *str, int res) {
 }
 
 int atoi(char *str) {
+    if (*str == '"') {
+        str++;
+    }
+
     if (*str == '-') {
         return -atoiHelper(str + 1, 0);
     }

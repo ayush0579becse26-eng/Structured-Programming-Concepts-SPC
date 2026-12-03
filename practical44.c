@@ -22,7 +22,10 @@ Explanation: In binary, a = 0101 and b = 1010. After a = a ^ b, a = 1111. Then b
 int main()
 { int a,b;
  scanf("%d %d",&a,&b);
- printf("%d %d",b,a);
+ a=a^b;
+ b=a^b;
+ a=a^b;
+ printf("%d %d",a,b);
     /* Enter your code here. Read input from STDIN. Print output to STDOUT */
     return 0;
 }
