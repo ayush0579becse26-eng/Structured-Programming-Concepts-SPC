@@ -31,3 +31,32 @@ Explanation:
 
 153 has 3 digits. 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153, which equals the number, so it is an Armstrong number.
 */
+#include <stdio.h>
+int main()
+{
+long long n,count=0,last,pow = 1,sum = 0;
+    scanf("%lld",&n);
+    long long temp = n;
+    long long c = n;
+    while(n>0){
+       n= n/10;
+        count++;
+    }
+    while(temp>0){
+        last = temp%10;
+        temp = temp/10;
+        pow = 1;
+        for(int k = 1;k<=count;k++){
+            pow = last*pow;
+        }
+        sum += pow;
+}
+    printf("Sum = %lld",sum);
+    if(sum==c){
+        printf("\nArmstrong Number");
+    }
+    else{
+        printf("\nNot an Armstrong Number");
+    }
+    return 0;
+    }
