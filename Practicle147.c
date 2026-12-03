@@ -41,3 +41,29 @@ Explanation:
 
 The numbers before 0 are 4, 9, -2 and 7. There are 4 of them, their sum is 18, and the largest is 9.
 */
+#include <stdio.h>
+int main()
+{
+    int n, sum = 0, count = 0, max;
+    do {
+        scanf("%d", &n);
+        if (count == 0 && n == 0) {
+            printf("No numbers entered");
+            return 0;
+        }
+        if (n != 0) {
+            if (count == 0) {
+                max = n;
+            }
+            else if (n > max) {
+                max = n;
+            }
+            count++;
+            sum += n;
+        }
+    } while (n != 0);
+    printf("Count = %d\n", count);
+    printf("Sum = %d\n", sum);
+    printf("Max = %d\n", max);
+    return 0;
+}
