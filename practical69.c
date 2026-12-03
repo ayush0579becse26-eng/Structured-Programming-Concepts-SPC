@@ -30,6 +30,8 @@ Sample Input
 3
 Sample Output*/
 
+#include <stdio.h>
+
 int removeDuplicates(int arr[], int size) {
     if (size <= 1) {
         return size;
@@ -44,4 +46,21 @@ int removeDuplicates(int arr[], int size) {
     }
 
     return j + 1;
+}
+
+int main() {
+    int T;
+    scanf("%d", &T);
+
+    int a[T];
+    for (int i = 0; i < T; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    int size = removeDuplicates(a, T);
+    for (int i = 0; i < size; i++) {
+        printf("%d ", a[i]);
+    }
+
+    return 0;
 }

@@ -29,6 +29,8 @@ Sample Output
 ﻿-1
 Constraints : Don't use second array.*/
 
+#include <stdio.h>
+
 void moveElements(int arr[], int n) {
     for (int i = 1; i < n; i++) {
         int key = arr[i];
@@ -42,4 +44,21 @@ void moveElements(int arr[], int n) {
             arr[j + 1] = key;
         }
     }
+}
+
+int main() {
+    int T;
+    scanf("%d", &T);
+
+    int a[T];
+    for (int i = 0; i < T; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    moveElements(a, T);
+    for (int i = 0; i < T; i++) {
+        printf("%d\n", a[i]);
+    }
+
+    return 0;
 }

@@ -20,6 +20,8 @@ Sample Output
 
 1 2 5*/
 
+#include <stdio.h>
+
 void delete(int a[], int T, int n) {
     int pos = -1;
 
@@ -40,4 +42,20 @@ void delete(int a[], int T, int n) {
     for (int i = 0; i < T; i++) {
         printf("%d ", a[i]);
     }
+}
+
+int main() {
+    int T;
+    scanf("%d", &T);
+
+    int a[T];
+    for (int i = 0; i < T; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    int n;
+    scanf("%d", &n);
+    delete(a, T, n);
+
+    return 0;
 }

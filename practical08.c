@@ -29,7 +29,7 @@ int main()
 
     scanf("%s", str);
 
-    for (i = 0; str[i] != '\\0'; i++)
+    for (i = 0; str[i] != '\0'; i++)
     {
         freq[str[i] - 'a']++;
     }
