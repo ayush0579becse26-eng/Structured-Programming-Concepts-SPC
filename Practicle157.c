@@ -17,3 +17,15 @@ Sample Output
 
 Explanation: 13 in binary is 1101, which has three 1s. Each step of n = n & (n − 1) removes the lowest set bit: 1101 → 1100 → 1000 → 0000, taking 3 steps.
 */
+#include <stdio.h>
+int main()
+{
+long long n,count=0,temp;
+    scanf("%lld",&n);
+  while(n>0){
+        n = n&(n-1);
+        count++;
+    }
+    printf("%lld",count);
+    return 0;
+}
