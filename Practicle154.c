@@ -41,3 +41,26 @@ Explanation:
 
 First 100 units cost 100 x 5 = 500. The next 100 units cost 100 x 7 = 700. The remaining 50 units cost 50 x 10 = 500. Energy charge = 1700, and with Rs 50 meter charge the total is Rs 1750.
 */
+#include <stdio.h>
+int main()
+{
+    long long n, price, next;
+    scanf("%lld", &n);
+    if (n <= 100) {
+        price = n * 5;
+    }
+    else if (n <= 200) {
+        price = 100 * 5 + (n - 100) * 7;
+    }
+    else if (n <= 300) {
+        price = 100 * 5 + 100 * 7 + (n - 200) * 10;
+    }
+    else {
+        price = 100 * 5 + 100 * 7 + 100 * 10
+                + (n - 300) * 12;
+    }
+    next = price + 50;
+    printf("Energy Charge = Rs %lld\n", price);
+    printf("Total Bill = Rs %lld\n", next);
+    return 0;
+}
