@@ -27,3 +27,16 @@ Leap Year
 
 Explanation: 2024 is divisible by 4 and not divisible by 100, so it is a leap year.
 */
+#include <stdio.h>
+int main()
+{
+    int n;
+    scanf("%d",&n);
+    if(n%4==0&&n%100!=0||n%400==0){
+        printf("Leap Year");
+    }
+    else{
+        printf("Not a Leap Year");
+    }
+    return 0;
+}
