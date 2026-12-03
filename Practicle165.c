@@ -31,3 +31,15 @@ Explanation:
 
 a = 5 + 9 = 14, then b = 14 - 9 = 5, then a = 14 - 5 = 9. The values are now swapped: a = 9 and b = 5.
 */
+#include <stdio.h>
+int main()
+{
+long long a,b;
+    scanf("%lld %lld",&a,&b);
+    printf("Before: a = %lld, b = %lld",a,b);
+    a = a+b;
+    b = a-b;
+    a = a-b;
+    printf("\nAfter: a = %lld, b = %lld",a,b);
+    return 0;
+}
