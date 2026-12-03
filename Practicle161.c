@@ -18,3 +18,15 @@ Sample Output
 
 Explanation: x ^ x = 0 and x ^ 0 = x, and XOR can be done in any order. So 2 ^ 3 ^ 5 ^ 3 ^ 2 = (2 ^ 2) ^ (3 ^ 3) ^ 5 = 0 ^ 0 ^ 5 = 5.
 */
+#include <stdio.h>
+int main()
+{
+int n,result=0,nn;
+    scanf("%d",&n);
+    for(int i=1;i<=n;i++){
+     scanf("%d",&nn);
+      result = result^nn;    
+    }
+    printf("%d",result);
+    return 0;
+}
