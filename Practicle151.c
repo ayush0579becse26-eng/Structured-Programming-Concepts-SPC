@@ -51,3 +51,23 @@ Explanation:
 
 Students 1, 3 and 4 have 40 or more marks, so they pass. Students 2 and 5 have less than 40, so they fail. That gives 3 passed and 2 failed.
 */
+#include <stdio.h>
+int main()
+{
+int n,marks,fail=0,pass=0;
+    scanf("%d",&n);
+    for(int i = 1 ; i<=n ; i++){
+        scanf("%d",&marks);
+            if(marks>=40){
+                pass++;
+                printf("\nStudent %d: PASS",i);
+            }
+            else{
+                fail++;
+                printf("\nStudent %d: FAIL",i);
+            }
+        }
+    printf("\nPassed = %d", pass);
+    printf("\nFailed = %d", fail);
+    return 0;
+    }
