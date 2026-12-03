@@ -35,3 +35,33 @@ Explanation:
 
 The loop takes digits from the end one at a time: 1, 2, 3, 2, 1, building the reverse 12321. There are 5 digits, and the reverse equals the original, so it is a palindrome.
 */
+#include <stdio.h>
+int main()
+{
+    long int n, last, reverse = 0, original;
+    int count = 0;
+    scanf("%ld", &n);
+    original = n;
+    if (n == 0)
+    {
+        count = 1;
+    }
+    while (n > 0)
+    {
+        last = n % 10;
+        reverse = reverse * 10 + last;
+        count++;
+        n = n / 10;
+    }
+    printf("Reverse = %ld", reverse);
+    printf("\nDigits = %d", count);
+    if (original == reverse)
+    {
+        printf("\nPalindrome");
+    }
+    else
+    {
+        printf("\nNot Palindrome");
+    }
+    return 0;
+}
