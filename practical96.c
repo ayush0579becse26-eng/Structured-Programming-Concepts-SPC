@@ -1,0 +1,15 @@
+/*Reverse a 4 digit number.
+Sample Input: 1234
+Sample Output: 4321
+*/
+#include <stdio.h>
+int main() {
+    int n, rev = 0;
+    scanf("%d", &n);
+    while (n > 0) {
+        rev = (rev * 10) + (n % 10);
+        n = n / 10;
+    }
+    printf("%d", rev);
+    return 0;
+}
