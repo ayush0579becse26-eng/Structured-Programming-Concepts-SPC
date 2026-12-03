@@ -49,3 +49,30 @@ Explanation:
 
 5 5 5 has all sides equal: Equilateral. 5 5 8 has two equal sides: Isosceles. 3 4 5 has all sides different: Scalene. For 1 2 3, 1 + 2 is not greater than 3, so it is an Invalid Triangle.
 */
+#include <stdio.h>
+int main()
+{
+    int T, a, b, c;
+    scanf("%d", &T);
+    for(int i = 1; i <= T; i++)
+    {
+        scanf("%d %d %d", &a, &b, &c);
+        if(a + b <= c || a + c <= b || b + c <= a)
+        {
+            printf("Invalid Triangle\n");
+        }
+        else if(a == b && b == c)
+        {
+            printf("Equilateral\n");
+        }
+        else if(a == b || b == c || a == c)
+        {
+            printf("Isosceles\n");
+        }
+        else
+        {
+            printf("Scalene\n");
+        }
+    }
+    return 0;
+}
