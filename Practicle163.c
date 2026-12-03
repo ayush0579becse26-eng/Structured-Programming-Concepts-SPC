@@ -19,3 +19,17 @@ Toggle: 14
 
 Explanation: 10 is 1010 and the mask 1 << 2 is 0100. Set: 1010 | 0100 = 1110 (14). Clear: 1010 & ~0100 = 1010 (10), since bit 2 was already 0. Toggle: 1010 ^ 0100 = 1110 (14).
 */
+#include <stdio.h>
+int main()
+{
+long long n,k,a,b,c,d;
+    scanf("%lld  %lld",&n,&k);
+    a = 1<<k;
+    b = n|a;
+    c = n&~a;
+    d = n^a;
+    printf("Set: %lld",b);
+    printf("\nClear: %lld",c);
+    printf("\nToggle: %lld",d);
+    return 0;
+}
