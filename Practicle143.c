@@ -71,3 +71,40 @@ Qualified
 
 Boundary cases: Exactly 90 minutes, exactly 120 minutes, and exactly 2 penalties.c
 */
+#include <stdio.h>
+int main()
+{
+int a,b,c;
+    scanf("%d %d %d",&a,&b,&c);
+    if(a>5||a<0||b<0||c<0){
+        printf("Invalid input");
+    }
+   else if(a==5){
+        if(b<=90&&c==0){
+            printf("Direct finalist");
+        }
+        else{
+            printf("Qualified");
+        }
+    }
+    else if(a==4){
+        if(b<=120&&c<=2){
+            printf("Qualified");
+        }
+        else{
+            printf("Waitlisted");
+        }
+    }
+    else if(a==3){
+        if(c==0){
+            printf("Waitlisted");
+        }
+        else{
+            printf("Not qualified");
+        }
+    }
+    else{
+        printf("Not qualified");
+    }
+    return 0;
+}
