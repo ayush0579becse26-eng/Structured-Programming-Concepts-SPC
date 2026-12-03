@@ -1,3 +1,4 @@
+// Frequency of each element
 #include <stdio.h>
 int main()
 {
