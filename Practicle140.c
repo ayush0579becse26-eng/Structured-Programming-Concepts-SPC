@@ -37,3 +37,25 @@ Explanation:
 
 Attempt 1: 1234 is wrong, so the loop continues. Attempt 2: 4321 matches, so the loop stops and access is granted in 2 attempts.
 */
+#include <stdio.h>
+int main()
+{
+int n,correct_pin,count=0,number=0;
+    scanf("%d",&correct_pin);
+    do{
+        scanf("%d",&n);
+        if(n==correct_pin){
+            number++;
+            printf("Access Granted in %d attempt(s)",number);
+            break;
+        }
+        else{
+            number++;
+            if(number==3){
+                printf("Card Blocked");
+                break;
+            }
+        }
+    }while(number<3);
+    return 0;
+}
