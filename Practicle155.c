@@ -17,3 +17,14 @@ Sample Output
 
 Explanation: For each bit position i from 7 down to 0, (N >> i) & 1 gives that bit. 13 = 8 + 4 + 1, so bits 3, 2 and 0 are 1 and the rest are 0, giving 00001101.
 */
+#include <stdio.h>
+int main()
+{
+int n,bit;
+    scanf("%d",&n);
+    for(int i = 7 ; i>=0 ; i--){
+        bit = (n>>i)&1;
+        printf("%d",bit);
+    }
+    return 0;
+}
