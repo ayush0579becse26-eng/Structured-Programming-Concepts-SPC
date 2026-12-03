@@ -1,21 +1,6 @@
+
 /*
 Question: Reverse Each Word of a Sentence
-
-Write a C program that reads a sentence into a character array and
-reverses each word in place, keeping the words in their original order.
-Words are separated by single spaces.
-
-Input:
-A single line containing a sentence.
-
-Output:
-The sentence with every word reversed.
-
-Sample Input:
-Hello World
-
-Sample Output:
-olleH dlroW
 */
 
 #include <stdio.h>
@@ -23,9 +8,8 @@ olleH dlroW
 
 int main()
 {
-    char str[201];
-    int i, start = 0, end, j;
-    char temp;
+    char str[201], temp;
+    int i, start = 0, end;
 
     fgets(str, 201, stdin);
 
