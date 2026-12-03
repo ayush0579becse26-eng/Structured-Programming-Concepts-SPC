@@ -31,3 +31,21 @@ Explanation:
 
 Even numbers 2 + 4 + 6 + 8 + 10 = 30. Odd numbers 1 + 3 + 5 + 7 + 9 = 25.
 */
+#include <stdio.h>
+int main()
+{
+    int n;
+    long long sum = 0,odd = 0;
+    scanf("%d",&n);
+    for(int i = 1 ; i<=n ; i++){
+        if(i%2==0){
+            sum = sum+i;
+        }
+        else{
+            odd = odd + i ;
+        }
+    }
+    printf("Even Sum = %lld",sum);
+     printf("\nOdd Sum = %lld",odd);
+    return 0;
+}
