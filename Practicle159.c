@@ -30,3 +30,18 @@ Explanation:
 3. & is higher than |: 5 | (3 & 2) = 5 | 2 = 0101 | 0010 = 0111 = 7.
 4. - is higher than >>: (5 − 3) >> 1 = 2 >> 1 = 1.
 */
+#include <stdio.h>
+int main()
+{
+int a,b,c,l,m,n,o;
+    scanf("%d %d %d",&a,&b,&c);
+    l = a+b*c;
+    m = a+b<<c;
+    n = a|b&c;
+    o = a-b>>1;
+    printf("%d",l);
+    printf("\n%d",m);
+    printf("\n%d",n);
+    printf("\n%d",o);
+    return 0;
+}
