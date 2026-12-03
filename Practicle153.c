@@ -86,7 +86,3 @@ int main()
   printf("\nA+ Count= %d",count);
     return 0;
 }
-Explanation:
-
-95 is 90 or more: A+. 72 is in 70 to 79: B. 58 is in 40 to 59: D. 33 is below 40: F. Only one student got A+.
-*/
