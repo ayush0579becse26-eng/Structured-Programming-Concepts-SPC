@@ -35,3 +35,23 @@ Explanation:
 
 Row 1 prints 1, row 2 prints 1 2, row 3 prints 1 2 3, and row 4 prints 1 2 3 4. In total 1 + 2 + 3 + 4 = 10 numbers are printed.
 */
+#include <stdio.h>
+int main()
+{
+    int n,count=0;
+    scanf("%d",&n);
+    for(int i = 1 ; i<=n ; i++){
+        for(int j = 1 ; j<=i ; j++){
+            if(j==1){
+                printf("%d",j);
+            }
+            else{
+                printf(" %d",j);
+            }
+            count++;
+        }
+        printf("\n");
+    }
+    printf("Total = %d",count);
+    return 0;
+}
