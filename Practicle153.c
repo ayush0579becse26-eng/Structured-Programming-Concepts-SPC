@@ -54,7 +54,38 @@ Sample Output:
 33 -> F
 
 A+ Count = 1
-
+#include <stdio.h>
+/* Include other headers as needed */
+int main()
+{ int n;
+ scanf("%d",&n);
+ int marks;
+ int  count=0;
+ for(int i=1; i<=n; i++){
+     scanf("%d",&marks);
+     if(marks>=90 && marks<=100){
+         printf("%d -> A+",marks);
+         count++;
+     }
+     else if(marks>=80 && marks<=89){
+         printf("\n%d -> A",marks);
+     }
+     else if(marks>=70 && marks<=79){
+         printf("\n%d -> B",marks);
+     }
+     else if(marks>=60 && marks<=69){
+         printf("\n%d -> C",marks);
+     }
+     else if(marks>=40 && marks<=59){
+         printf("\n%d -> D",marks);
+     }
+     else{
+         printf("\n%d -> F",marks);
+     }
+ }
+  printf("\nA+ Count= %d",count);
+    return 0;
+}
 Explanation:
 
 95 is 90 or more: A+. 72 is in 70 to 79: B. 58 is in 40 to 59: D. 33 is below 40: F. Only one student got A+.
