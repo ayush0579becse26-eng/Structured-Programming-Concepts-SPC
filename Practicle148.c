@@ -35,3 +35,20 @@ Explanation:
 
 -7 has its sign bit set and 12 does not, so their XOR has the sign bit set and is negative, which means Opposite Signs. The three XOR steps then swap the values, so a = 12 and b = -7.
 */
+#include <stdio.h>
+int main()
+{
+int a,b;
+    scanf("%d %d",&a,&b);
+    if((a^b)<0){
+        printf("Opposite Signs");
+    }
+    else{
+        printf("Same Signs");
+    }
+    a= a^b;
+    b= a^b;
+    a= a^b;
+        printf("\nAfter Swap: a = %d, b = %d",a,b);
+    return 0;
+}
