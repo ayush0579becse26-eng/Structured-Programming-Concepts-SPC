@@ -30,3 +30,18 @@ Explanation:
 3. % and * associate left to right: (20 % 3) × 4 = 2 × 4 = 8.
 4. Assignment operators associate right to left: b -= c runs first, making b = 3 − 4 = −1, then a = 20 − (−1) = 21.
 */
+#include <stdio.h>
+int main()
+{
+int a,b,c,div,min,mod,lol;
+    scanf("%d %d %d",&a,&b,&c);
+    div = a/b*c;
+    min = a-b-c;
+    mod = a%b*c;
+    lol = a-=b -=c;
+    printf("%d",div);
+    printf("\n%d",min);
+    printf("\n%d",mod);
+    printf("\n%d",lol);
+    return 0;
+}
