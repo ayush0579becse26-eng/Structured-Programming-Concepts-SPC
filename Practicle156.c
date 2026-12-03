@@ -17,3 +17,18 @@ Yes
 
 Explanation: A power of two has exactly one set bit. 16 is 10000 and 15 is 01111, so 16 & 15 = 0. Since 16 > 0 and 16 & 15 is 0, 16 is a power of two.
 */
+#include <stdio.h>
+int main()
+{
+int n,lol,mii;
+    scanf("%d",&n);
+    mii = n-1;
+    lol = n&mii;
+    if(lol==0&&n>0){
+        printf("Yes");
+    }
+    else{
+        printf("No");
+    }
+    return 0;
+}
