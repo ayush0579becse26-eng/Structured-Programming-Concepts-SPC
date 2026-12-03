@@ -31,3 +31,23 @@ Explanation:
 
 Round 1: 9+8+7+5 = 29. Round 2: 2+9 = 11. Round 3: 1+1 = 2. The result 2 is a single digit, so the digital root is 2 after 3 rounds.
 */
+#include <stdio.h>
+int main()
+{
+    unsigned long long n,sum=0,last,c,round = 0;
+    scanf("%llu",&n);
+    do{
+        sum = 0;
+        last = n;
+    do{
+       last = n%10;
+           sum+=last;
+       n = n/10;
+    }while(n>0);
+        n=sum;
+        round++;
+    }while(n>=10);
+    printf("Digital Root = %llu",n);
+    printf("\nRounds = %llu",round);
+    return 0;
+}
